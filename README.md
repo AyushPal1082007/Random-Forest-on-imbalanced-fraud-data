@@ -206,6 +206,6 @@ It highlights the importance of selecting appropriate evaluation metrics and und
 
 ---
 
-**Author:** Your Name
+**Author:** Ayush Pal
 
 **Tools:** Python | Scikit-learn | Pandas | NumPy | Matplotlib | Seaborn
